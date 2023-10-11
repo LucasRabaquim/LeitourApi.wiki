@@ -10,10 +10,10 @@ Métodos:
 <br>`body: Objeto Usuario`
 <br>`)`
 <br>Possíveis retornos:
-* Usuário com Token de autenticação
-* Mensagem de Erro: usuário não existe
-* Mensagem de Erro: usuário está desativado
-* Mensagem de Erro: Senha incorreta
+* (200) Usuário com Token de autenticação
+* (404) Mensagem de Erro: usuário não existe
+* (400) Mensagem de Erro: usuário está desativado
+* (400) Mensagem de Erro: Senha incorreta
 <br>
 
 **AddUser**
@@ -24,8 +24,8 @@ Métodos:
 <br>`body: Objeto Usuario`
 <br>`)`
 <br>Possíveis retornos:
-* Usuário com Token de autenticação
-* Mensagem de Erro: usuário já existe
+* (201) Usuário com Token de autenticação
+* (400) Mensagem de Erro: usuário já existe
 <br>
 
 **GetUsers**
@@ -34,7 +34,8 @@ Métodos:
 <br>`Rota: ("")`
 <br>`Parâmetros:()`
 <br>Possíveis retornos:
-* Retorna todos os usuários do sistema
+* (200) Retorna todos os usuários do sistema
+* (404) Mensagem de erro: Nenhum usuário está no sistema
 <br>
 
 **GetUser**
@@ -45,8 +46,8 @@ Métodos:
 <br>`url: int id`
 <br>`)`
 <br>Possíveis retornos:
-* Retorna o usuário com o id especificado
-* Mensagem de erro: o usuário não existe
+* (200) Retorna o usuário com o id especificado
+* (404) Mensagem de erro: o usuário não existe
 <br>
 
 **GetUserByEmail**
@@ -57,8 +58,8 @@ Métodos:
 <br>`url: String email`
 <br>`)`
 <br>Possíveis retornos:
-* Retorna o usuário com o email especificado
-* Mensagem de erro: o usuário não existe
+* (200) Retorna o usuário com o email especificado
+* (404) Mensagem de erro: o usuário não existe
 <br>
 
 **PutUser**
@@ -70,10 +71,10 @@ Métodos:
 <br>`body: Objeto Usuario`
 <br>`)`
 <br>Possíveis retornos:
-* Usuário alterado
-* Mensagem de Erro: usuário não existe
-* Mensagem de Erro: usuário está desativado
-* Mensagem de Erro: você não tem permissão
+* (200) Usuário alterado
+* (404) Mensagem de Erro: usuário não existe
+* (400) Mensagem de Erro: usuário está desativado
+* (401) Mensagem de Erro: você não tem permissão
 <br>
 
 **DeactivateUser**
@@ -84,8 +85,8 @@ Métodos:
 <br>`header:String token`
 <br>`)`
 <br>Possíveis retornos:
-* Usuário alterado
-* Mensagem de Erro: usuário não existe
-* Mensagem de Erro: usuário está desativado
-* Mensagem de Erro: você não tem permissão
+* (200) Usuário alterado
+* (404) Mensagem de Erro: usuário não existe
+* (400) Mensagem de Erro: usuário está desativado
+* (401) Mensagem de Erro: você não tem permissão
 
